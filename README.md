@@ -53,4 +53,4 @@ your trading data staying on your side.
 
 ---
 
-<sub>Voltnir Technologies B.V. · Netherlands</sub>
+<sub>Voltnir B.V. · Netherlands</sub>
